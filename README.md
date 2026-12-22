@@ -24,7 +24,7 @@ A cross-platform productivity and learning platform with college/holiday schedul
 
 **Built with:** HTML, CSS, JavaScript, Android, Web Audio API, Screen Wake Lock API, Open Library API.
 
-### [SecurePass Vault Pro](https://github.com/charanft18)
+### SecurePass Vault Pro
 A browser-based password manager and credential security analyzer featuring password generation, strength analysis, duplicate detection, local vault operations, hygiene insights, and JSON backup export.
 
 **Built with:** HTML, CSS, JavaScript, Local Storage.
