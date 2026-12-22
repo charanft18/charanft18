@@ -6,7 +6,7 @@ I build practical web and software projects while strengthening my foundations i
 
 📍 Kakinada, Andhra Pradesh, India · 🎓 Aditya University · 2024–2028
 
-[Resume & documents](https://drive.google.com/drive/folders/1Ldvsf75ifPUKgvg2blGf3uAUzJVErOJ_) · [LinkedIn](https://linkedin.com/in/anjucharan) · [LeetCode](https://leetcode.com/u/Anjucharan) · [HackerRank](https://hackerrank.com/profile/24B11CS141)
+[Resume & documents](https://drive.google.com/file/d/1BhcM2rBLQ8XV1Voq5q0f9q7KlXLkyxp2/view) · [LinkedIn](https://linkedin.com/in/anjucharan) · [LeetCode](https://leetcode.com/u/Anjucharan) · [HackerRank](https://hackerrank.com/profile/24B11CS141)
 
 ---
 
